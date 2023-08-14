@@ -26,10 +26,10 @@ pvc_flange(pvc)
 
 ![](https://github.com/jon-gilbert/openscad_pvc/blob/main/docs/images/openscad_pvc/section-pvc-component-part-modules_fig1.png)
 
-There's other examples in [the examples directory](examples/), and a full overview on selecting PVC specifications by schedule, and on joining individual PVC parts, can be found in [the docs](docs/openscad_pvc.scad.md).
+There's other examples in [the examples directory](https://github.com/jon-gilbert/openscad_pvc/tree/main/examples).
 
 # Installation
 Info on how to install `openscad_pvc` and the external libraries needed can be found at [the Installation wiki](Installation).
 
 # Library Reference
-The complete set of supported parts modules can be found in the [library reference document](openscad_pvc.scad).
+A full overview on selecting PVC specifications by schedule, the parts supported, and on joining individual PVC parts, can be found in [the library reference document](openscad_pvc.scad).
