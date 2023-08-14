@@ -13,24 +13,24 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: PVC Specification Selection](#section-pvc-specification-selection)
-    - [`pvc_spec_lookup()`](#function-pvc_spec_lookup)
+    - [`pvc_spec_lookup()`](#function-pvc_spec_lookup) – Look up a PVC schedule specification
 
 2. [Section: PVC Component Part Modules](#section-pvc-component-part-modules)
-    - [`pvc_pipe()`](#module-pvc_pipe)
-    - [`pvc_elbow()`](#module-pvc_elbow)
-    - [`pvc_wye()`](#module-pvc_wye)
-    - [`pvc_tee()`](#module-pvc_tee)
-    - [`pvc_corner()`](#module-pvc_corner)
-    - [`pvc_side_outlet_tee()`](#module-pvc_side_outlet_tee)
-    - [`pvc_cross()`](#module-pvc_cross)
-    - [`pvc_six_way_joint()`](#module-pvc_six_way_joint)
-    - [`pvc_coupling()`](#module-pvc_coupling)
-    - [`pvc_cap()`](#module-pvc_cap)
-    - [`pvc_plug()`](#module-pvc_plug)
-    - [`pvc_adapter()`](#module-pvc_adapter)
-    - [`pvc_bushing()`](#module-pvc_bushing)
-    - [`pvc_nipple()`](#module-pvc_nipple)
-    - [`pvc_flange()`](#module-pvc_flange)
+    - [`pvc_pipe()`](#module-pvc_pipe) – Create a PVC pipe model
+    - [`pvc_elbow()`](#module-pvc_elbow) – Create a PVC elbow model
+    - [`pvc_wye()`](#module-pvc_wye) – Create a PVC wye model
+    - [`pvc_tee()`](#module-pvc_tee) – Create a PVC tee model
+    - [`pvc_corner()`](#module-pvc_corner) – Create a PVC corner model
+    - [`pvc_side_outlet_tee()`](#module-pvc_side_outlet_tee) – Create a PVC side-outlet tee model
+    - [`pvc_cross()`](#module-pvc_cross) – Create a PVC cross model
+    - [`pvc_six_way_joint()`](#module-pvc_six_way_joint) – Create a PVC six-way joint model
+    - [`pvc_coupling()`](#module-pvc_coupling) – Create a PVC coupling model
+    - [`pvc_cap()`](#module-pvc_cap) – Create a PVC cap model
+    - [`pvc_plug()`](#module-pvc_plug) – Create a PVC plug model
+    - [`pvc_adapter()`](#module-pvc_adapter) – Create a PVC adapter model
+    - [`pvc_bushing()`](#module-pvc_bushing) – Create a PVC bushing model
+    - [`pvc_nipple()`](#module-pvc_nipple) – Create a PVC nipple model
+    - [`pvc_flange()`](#module-pvc_flange) – Create a PVC flange model
 
 3. [Section: Constants](#section-constants)
     - [`PVC_KNOWN_SCHEDULES`](#constant-pvc_known_schedules)
@@ -66,6 +66,8 @@ pvc_elbow(pvc)
 ```
 
 ### Function: pvc\_spec\_lookup()
+
+**Synopsis:** Look up a PVC schedule specification
 
 **Usage:** 
 
@@ -188,6 +190,8 @@ pvc_flange(pvc)
 
 ### Module: pvc\_pipe()
 
+**Synopsis:** Create a PVC pipe model
+
 **Usage:** 
 
 - pvc_pipe(pvc, length);
@@ -262,6 +266,8 @@ see a lot of threaded pipes: you see pipes that are mated to parts that have thr
 
 ### Module: pvc\_elbow()
 
+**Synopsis:** Create a PVC elbow model
+
 **Usage:** 
 
 - pvc_elbow(pvc, angle);
@@ -334,6 +340,8 @@ rightmost or topmost position.
 
 ### Module: pvc\_wye()
 
+**Synopsis:** Create a PVC wye model
+
 **Usage:** 
 
 - pvc_wye(pvc);
@@ -394,6 +402,8 @@ rightmost or topmost position.
 ---
 
 ### Module: pvc\_tee()
+
+**Synopsis:** Create a PVC tee model
 
 **Usage:** 
 
@@ -465,6 +475,8 @@ rightmost or leftmost position.
 
 ### Module: pvc\_corner()
 
+**Synopsis:** Create a PVC corner model
+
 **Usage:** 
 
 - pvc_corner(pvc);
@@ -525,6 +537,8 @@ rightmost or topmost position.
 ---
 
 ### Module: pvc\_side\_outlet\_tee()
+
+**Synopsis:** Create a PVC side-outlet tee model
 
 **Usage:** 
 
@@ -598,6 +612,8 @@ rightmost or foremost position.
 
 ### Module: pvc\_cross()
 
+**Synopsis:** Create a PVC cross model
+
 **Usage:** 
 
 - pvc_cross(pvc);
@@ -668,6 +684,8 @@ rightmost or foremost position.
 ---
 
 ### Module: pvc\_six\_way\_joint()
+
+**Synopsis:** Create a PVC six-way joint model
 
 **Usage:** 
 
@@ -742,6 +760,8 @@ rightmost or foremost position.
 
 ### Module: pvc\_coupling()
 
+**Synopsis:** Create a PVC coupling model
+
 **Usage:** 
 
 - pvc_coupling(pvc);
@@ -812,6 +832,8 @@ the ends aren't a socket or fipt, but I'd try to avoid it.
 ---
 
 ### Module: pvc\_cap()
+
+**Synopsis:** Create a PVC cap model
 
 **Usage:** 
 
@@ -890,6 +912,8 @@ that list.
 ---
 
 ### Module: pvc\_plug()
+
+**Synopsis:** Create a PVC plug model
 
 **Usage:** 
 
@@ -970,6 +994,8 @@ that list.
 
 ### Module: pvc\_adapter()
 
+**Synopsis:** Create a PVC adapter model
+
 **Usage:** 
 
 - pvc_adapter(pvc1, pvc2);
@@ -1035,6 +1061,8 @@ you'd do that in the first place.
 ---
 
 ### Module: pvc\_bushing()
+
+**Synopsis:** Create a PVC bushing model
 
 **Usage:** 
 
@@ -1123,6 +1151,8 @@ is neither "mipt" nor "spigot".
 
 ### Module: pvc\_nipple()
 
+**Synopsis:** Create a PVC nipple model
+
 **Usage:** 
 
 - pvc_nipple(pvc);
@@ -1180,6 +1210,8 @@ I dislike the name "nipple" for this PVC part, but it's what they call it at Hom
 ---
 
 ### Module: pvc\_flange()
+
+**Synopsis:** Create a PVC flange model
 
 **Usage:** 
 
