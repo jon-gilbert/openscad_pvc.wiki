@@ -1,0 +1,1 @@
+You can find some starter examples in the repo, under the `examples/` directory: https://github.com/jon-gilbert/openscad_pvc/tree/main/examples
